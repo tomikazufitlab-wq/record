@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>トレーニング記録</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+
+  <!-- ナビゲーション -->
+  <nav class="nav">
+    <span class="nav__brand">💪 トレーニング記録</span>
+    <a href="#" class="nav__link" data-page="dashboard">ホーム</a>
+    <a href="#" class="nav__link" data-page="form">記録追加</a>
+    <a href="#" class="nav__link" data-page="list">履歴</a>
+    <a href="#" class="nav__link" data-page="stats">統計</a>
+  </nav>
+
+  <!-- メインコンテンツ -->
+  <main class="main">
+    <div id="content"></div>
+  </main>
+
+  <!-- トースト通知 -->
+  <div class="toast" id="toast"></div>
+
+  <!-- ユーティリティ -->
+  <script src="js/utils/helpers.js"></script>
+  <script src="js/utils/calculator.js"></script>
+
+  <!-- ストレージ -->
+  <script src="js/storage.js"></script>
+
+  <!-- モデル -->
+  <script src="js/models/exercise.js"></script>
+  <script src="js/models/workout.js"></script>
+
+  <!-- ビュー -->
+  <script src="js/views/dashboard.js"></script>
+  <script src="js/views/logForm.js"></script>
+  <script src="js/views/logList.js"></script>
+  <script src="js/views/stats.js"></script>
+
+  <!-- アプリ -->
+  <script src="js/app.js"></script>
+
+</body>
+</html>

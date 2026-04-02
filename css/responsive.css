@@ -1,0 +1,32 @@
+/* モバイル対応 */
+
+@media (max-width: 600px) {
+  .nav__brand { font-size: 14px; margin-right: 8px; }
+  .nav__link { padding: 6px 8px; font-size: 13px; }
+
+  .main { padding: 16px 12px; }
+
+  .stats-row { gap: 8px; }
+  .stat-card { min-width: 90px; padding: 12px 8px; }
+  .stat-value { font-size: 26px; }
+
+  .filter-bar { flex-direction: column; }
+  .filter-bar input, .filter-bar select { width: 100%; min-width: unset; }
+
+  .log-card__stats { flex-direction: column; gap: 4px; }
+
+  .form-actions { flex-direction: column-reverse; }
+  .form-actions .btn { width: 100%; }
+
+  /* セットテーブル モバイル */
+  .set-td-weight { width: 100px; }
+  .set-td-reps   { width: 85px; }
+  .set-td-weight input,
+  .set-td-reps input { font-size: 18px; padding: 10px 8px; }
+  .btn--add-set { padding: 13px; font-size: 16px; }
+
+  .data-table { font-size: 12px; }
+  .data-table th, .data-table td { padding: 8px 8px; }
+
+  .list-header { flex-direction: column; align-items: flex-start; gap: 8px; }
+}
